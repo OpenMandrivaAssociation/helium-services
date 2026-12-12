@@ -61,7 +61,6 @@ Source19:	helium-services-dicts.path
 Patch0:		helium-services-ubo-bun.patch
 
 BuildRequires:	cargo
-BuildRequires:	clang
 BuildRequires:	cmake
 BuildRequires:	gzip
 BuildRequires:	make
